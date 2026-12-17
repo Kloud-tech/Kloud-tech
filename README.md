@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Alexandre 👋
+# Hi, I'm Alexandre 🤙
 
 **Final-year Fintech engineering student at ESILV Paris**
 Back from an exchange semester at Reykjavik University 🇮🇸
@@ -33,19 +33,19 @@ Looking for a final-year internship building **on-chain finance products**
 
 ---
 
-### 🚀 Projects
+###  Projects
 
 | Project | What it is | Stack |
 |---|---|---|
 | ⛓️ **[Chimera Protocol](https://github.com/Kloud-tech/SUI-HACKATON-DEVINCI-2025)**<br><sub>DaVinci Blockchain x Sui hackathon, 2025</sub> | Web3 game on Sui. I wrote the Move smart contracts: monster NFTs, in-game currency and battle settlement. Battles run off-chain in a TEE, then settle on-chain. | Move · Sui · TypeScript |
-| 🪙 **[ERC-20 token](https://github.com/Kloud-tech/TD-ERC20-101-Solution)** | Token with allowlist and tiered sale, Foundry deployment scripts and tests, deployed on Sepolia. | Solidity · Foundry · OpenZeppelin |
-| 🖼️ **[ERC-721 dApp](https://github.com/Kloud-tech/erc721-ux-solution)** | React front end for an NFT collection: minting, signature-based claims, wallet inventory. | React · ethers.js · MetaMask |
-| 🦀 **[Git in Rust](https://github.com/Kloud-tech/Git-in-rust)** | Minimal Git object store: blobs, trees and commits addressed by SHA-1 and zlib-compressed, tested against real Git. | Rust |
-| 🧠 **[ML Foundations](https://github.com/Kloud-tech/ml-foundations)**<br><sub>Reykjavik University, 2026</sub> | Ten notebooks, from feature engineering and gradient boosting with SHAP to CNN transfer learning and a fine-tuned DistilBERT. | Python · scikit-learn · PyTorch |
-| 📈 **[Rust coursework](https://github.com/Kloud-tech/RUST-TD-2025)** | Market data aggregator (tokio, PostgreSQL, live WebSocket dashboard) and Loglyzer, a parallel log analysis CLI. | Rust · tokio · PostgreSQL |
+|  **[ERC-20 token](https://github.com/Kloud-tech/TD-ERC20-101-Solution)** | Token with allowlist and tiered sale, Foundry deployment scripts and tests, deployed on Sepolia. | Solidity · Foundry · OpenZeppelin |
+|  **[ERC-721 dApp](https://github.com/Kloud-tech/erc721-ux-solution)** | React front end for an NFT collection: minting, signature-based claims, wallet inventory. | React · ethers.js · MetaMask |
+|  **[Git in Rust](https://github.com/Kloud-tech/Git-in-rust)** | Minimal Git object store: blobs, trees and commits addressed by SHA-1 and zlib-compressed, tested against real Git. | Rust |
+|  **[ML Foundations](https://github.com/Kloud-tech/ml-foundations)**<br><sub>Reykjavik University, 2026</sub> | Ten notebooks, from feature engineering and gradient boosting with SHAP to CNN transfer learning and a fine-tuned DistilBERT. | Python · scikit-learn · PyTorch |
+|  **[Rust coursework](https://github.com/Kloud-tech/RUST-TD-2025)** | Market data aggregator (tokio, PostgreSQL, live WebSocket dashboard) and Loglyzer, a parallel log analysis CLI. | Rust · tokio · PostgreSQL |
 
 ---
 
-### 🎯 Interests
+###  Interests
 
 Tokenized finance · DeFi · Smart contract security · Machine learning
