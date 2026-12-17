@@ -3,7 +3,7 @@
 # Hi, I'm Alexandre 🤙
 
 **Final-year Fintech engineering student at ESILV Paris** |
-Back from an exchange semester at Reykjavik University 🇮🇸
+Back from an exchange semester at Reykjavik University 🇮🇸 <br>
 Looking for a final-year internship building **on-chain finance products**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-alexandre--koch--pro-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alexandre-koch-pro)
