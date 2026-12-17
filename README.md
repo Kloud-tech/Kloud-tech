@@ -2,7 +2,7 @@
 
 # Hi, I'm Alexandre 🤙
 
-**Final-year Fintech engineering student at ESILV Paris**
+**Final-year Fintech engineering student at ESILV Paris** |
 Back from an exchange semester at Reykjavik University 🇮🇸
 Looking for a final-year internship building **on-chain finance products**
 
